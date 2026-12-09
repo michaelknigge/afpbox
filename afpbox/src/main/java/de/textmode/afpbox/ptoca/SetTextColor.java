@@ -35,7 +35,10 @@ public final class SetTextColor extends PtocaControlSequence {
         super(functionType, data);
 
         if (this.getData().length != 4 && this.getData().length != 5) {
-            throw new AfpException("PTOCA control sequence STC has invalid length of " + this.getData().length + " bytes (expected 4 or 5 bytes)");
+            throw new AfpException(
+                    "PTOCA control sequence STC has invalid length of "
+                            + this.getData().length
+                            + " bytes (expected 4 or 5 bytes)");
         }
     }
 

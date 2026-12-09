@@ -98,6 +98,7 @@ public final class LocalDateAndTimeStampTriplet extends Triplet {
     public int getSecond() {
         return ByteUtils.toUnsignedInteger16(this.getData(), 13);
     }
+
     /**
      * Returns the Hundredth of second.
      *

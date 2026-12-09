@@ -34,7 +34,10 @@ public final class DrawBaselineAxisRule extends PtocaControlSequence {
         super(functionType, data);
 
         if (this.getData().length != 4 && this.getData().length != 7) {
-            throw new AfpException("PTOCA control sequence DBR has invalid length of " + this.getData().length + " bytes (expected 4 or 7 bytes)");
+            throw new AfpException(
+                    "PTOCA control sequence DBR has invalid length of "
+                            + this.getData().length
+                            + " bytes (expected 4 or 7 bytes)");
         }
     }
 

@@ -35,7 +35,10 @@ public final class TemporaryBaselineMove extends PtocaControlSequence {
         super(functionType, data);
 
         if (this.getData().length != 3 && this.getData().length != 4 && this.getData().length != 6) {
-            throw new AfpException("PTOCA control sequence TBM has invalid length of " + this.getData().length + " bytes (expected 3, 4 or 6 bytes)");
+            throw new AfpException(
+                    "PTOCA control sequence TBM has invalid length of "
+                            + this.getData().length
+                            + " bytes (expected 3, 4 or 6 bytes)");
         }
     }
 

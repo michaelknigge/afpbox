@@ -35,7 +35,10 @@ public final class RepeatString extends PtocaControlSequence {
         super(functionType, data);
 
         if (this.getData().length < 4) {
-            throw new AfpException("PTOCA control sequence RPS has invalid length of " + this.getData().length + " bytes (expected at least 4 bytes)");
+            throw new AfpException(
+                    "PTOCA control sequence RPS has invalid length of "
+                            + this.getData().length
+                            + " bytes (expected at least 4 bytes)");
         }
     }
 
